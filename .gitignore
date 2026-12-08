@@ -118,3 +118,6 @@ Thumbs.db
 # ==========================
 
 .cache/
+
+# Relatórios de cobertura gerados localmente
+coverage.xml
