@@ -3,7 +3,7 @@ import pandas as pd
 from src.exceptions.business_rule_error import (
     BusinessRuleError
 )
-from src.interfaces.validator import Validator
+from src.interfaces.validator_protocol import Validator
 
 
 class BusinessValidator(Validator):

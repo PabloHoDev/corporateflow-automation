@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.interfaces.service import Service
+from src.interfaces.service_protocol import Service
 
 
 class ExcelService(Service):

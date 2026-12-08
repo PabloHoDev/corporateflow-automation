@@ -1,7 +1,7 @@
 import re
 import unicodedata
 
-from src.interfaces.normalizer import Normalizer
+from src.interfaces.normalizer_protocol import Normalizer
 
 
 class TextNormalizer(Normalizer):

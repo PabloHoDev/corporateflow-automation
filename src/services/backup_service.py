@@ -2,7 +2,7 @@ from datetime import datetime
 from pathlib import Path
 import shutil
 
-from src.interfaces.service import Service
+from src.interfaces.service_protocol import Service
 
 
 class BackupService(Service):

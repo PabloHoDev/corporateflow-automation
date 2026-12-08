@@ -1,3 +1,5 @@
+from src.services.backup_service import BackupService
+
 def test_should_create_backup(
     tmp_path
 ):

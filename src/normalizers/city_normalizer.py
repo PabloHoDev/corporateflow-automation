@@ -1,6 +1,6 @@
 import re
 
-from src.interfaces.normalizer import Normalizer
+from src.interfaces.normalizer_protocol import Normalizer
 from src.normalizers.text_normalizer import (
     TextNormalizer
 )
