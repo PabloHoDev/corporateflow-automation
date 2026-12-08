@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from src.interfaces.service import Service
+from src.interfaces.service_protocol import Service
 from src.models.processing_result import ProcessingResult
 from src.models.report import Report
 

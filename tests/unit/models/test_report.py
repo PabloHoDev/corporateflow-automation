@@ -1,3 +1,7 @@
+from datetime import datetime
+from src.models.processing_result import ProcessingResult
+from src.models.report import Report
+
 def test_should_calculate_total_files():
 
     report = Report(

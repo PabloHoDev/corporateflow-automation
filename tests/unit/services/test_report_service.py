@@ -1,3 +1,7 @@
+from datetime import datetime
+from src.models.processing_result import ProcessingResult
+from src.services.report_service import ReportService
+
 def test_should_generate_report():
 
     service = ReportService()

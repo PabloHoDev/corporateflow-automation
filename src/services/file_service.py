@@ -1,7 +1,7 @@
 from datetime import datetime
 from pathlib import Path
 
-from src.interfaces.service import Service
+from src.interfaces.service_protocol import Service
 from src.models.input_file import InputFile
 
 

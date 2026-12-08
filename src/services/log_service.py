@@ -1,6 +1,6 @@
 import logging
 
-from src.interfaces.service import Service
+from src.interfaces.service_protocol import Service
 
 
 class LogService(Service):

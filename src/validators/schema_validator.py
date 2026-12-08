@@ -3,7 +3,7 @@ import pandas as pd
 from src.exceptions.file_validation_error import (
     FileValidationError
 )
-from src.interfaces.validator import Validator
+from src.interfaces.validator_protocol import Validator
 
 
 class SchemaValidator(Validator):
