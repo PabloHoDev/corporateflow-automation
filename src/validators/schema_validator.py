@@ -9,16 +9,16 @@ from src.interfaces.validator_protocol import Validator
 class SchemaValidator(Validator):
 
     REQUIRED_COLUMNS = {
-        "USUARIO",
-        "COD. PROCEDIMENTO"
-        "PROCEDIMENTO",
-        "NOME DO PRESTADOR",
-        "UF PRESTADOR",
-        "CIDADE PRESTADOR",
-        "VALOR DEPOSITO",
-        "DATA DEPOSITO",
-        "OBRIGACAO",
-        "AREA DA PENDENCIA",
+        "SOLICITANTE",
+        "COD. SERVICO",
+        "SERVICO",
+        "FORNECEDOR",
+        "UF FORNECEDOR",
+        "CIDADE FORNECEDOR",
+        "VALOR",
+        "DATA PAGAMENTO",
+        "TIPO DE SOLICITACAO",
+        "SETOR",
         "STATUS"
     }
 

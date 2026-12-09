@@ -43,7 +43,7 @@ A exceção poderá ser utilizada em situações como:
 
 ```python
 raise FileValidationError(
-    "A coluna 'OBRIGACAO' não foi encontrada."
+    "A coluna 'TIPO DE SOLICITACAO' não foi encontrada."
 )
 ```
 
