@@ -18,15 +18,15 @@ class BusinessValidator(Validator):
     }
 
     VALID_STATUS = {
-        "PENDENTE",
-        "NEGADO"
+        "ABERTO",
+        "RECUSADO"
     }
 
     VALID_AREAS = {
-        "RELACIONAMENTO",
-        "ASSIST RELACIONAMENTO",
-        "FINAN ATENDIMENTO",
-        "AUD AUTORIZACAO"
+        "COMPRAS",
+        "FINANCEIRO",
+        "FISCAL",
+        "AUDITORIA INTERNA"
     }
 
     def validate(
@@ -36,7 +36,7 @@ class BusinessValidator(Validator):
 
         invalid_ufs = (
             dataframe[
-                ~dataframe["UF PRESTADOR"]
+                ~dataframe["UF FORNECEDOR"]
                 .isin(self.VALID_UFS)
             ]
         )

@@ -30,7 +30,7 @@ A exceção poderá ser utilizada em situações como:
 - Transição de status não permitida.
 - SLA violado.
 - Incompatibilidade entre campos relacionados.
-- Obrigação incompatível com a UF.
+- Tipo de solicitação incompatível com a UF.
 - Regra operacional descumprida.
 - Violação de restrições corporativas.
 - Dados inconsistentes com o domínio da aplicação.
@@ -63,7 +63,7 @@ raise BusinessRuleError(
 
 ```python
 raise BusinessRuleError(
-    "A obrigação informada não é compatível com a UF selecionada."
+    "O tipo de solicitação informado não é compatível com a UF selecionada."
 )
 ```
 

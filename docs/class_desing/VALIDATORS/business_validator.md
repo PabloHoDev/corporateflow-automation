@@ -72,7 +72,7 @@ Exemplos:
 
 Exemplos:
 
-- obrigação incompatível com a UF;
+- tipo de solicitação incompatível com a UF;
 - categoria incompatível com o tipo de registro;
 - relacionamento inválido entre campos.
 
