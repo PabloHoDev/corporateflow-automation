@@ -1,9 +1,8 @@
 from src.services.log_service import LogService
 
-def test_should_create_logger():
 
-    service = LogService()
+def test_should_create_named_logger():
 
-    logger = service.get_logger()
+    logger = LogService().get_logger("corporateflow.teste")
 
-    assert logger is not None
+    assert logger.name == "corporateflow.teste"

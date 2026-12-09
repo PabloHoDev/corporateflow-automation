@@ -5,10 +5,16 @@ from src.core.execution_context import (
 )
 
 
-def test_should_create_execution_context():
+def test_should_create_execution_context(app_config):
+
+    started_at = datetime.now()
 
     context = ExecutionContext(
-        started_at=datetime.now()
+        configuration=app_config,
+        started_at=started_at
     )
 
+    assert context.configuration is app_config
+    assert context.started_at == started_at
     assert context.results == []
+    assert context.metadata == {}
