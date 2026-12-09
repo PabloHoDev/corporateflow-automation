@@ -1,16 +1,18 @@
 from src.services.file_service import FileService
 
-def test_should_list_files(
-    tmp_path
-):
-    file = tmp_path / "teste.xlsx"
 
-    file.touch()
+def test_should_discover_supported_files(tmp_path):
 
-    service = FileService()
+    for nome in ("planilha.xlsx", "antiga.XLS", "dados.csv", "notas.txt"):
+        (tmp_path / nome).write_text("x")
+    (tmp_path / "subpasta.xlsx").mkdir()
 
-    files = service.list_files(
-        tmp_path
-    )
+    files = FileService().discover_files(tmp_path)
 
-    assert len(files) == 1
+    assert sorted(f.file_name for f in files) == [
+        "antiga.XLS",
+        "dados.csv",
+        "planilha.xlsx",
+    ]
+    assert {f.extension for f in files} == {".xls", ".csv", ".xlsx"}
+    assert all(f.status == "DISCOVERED" for f in files)

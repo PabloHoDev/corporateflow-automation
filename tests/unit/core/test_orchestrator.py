@@ -5,30 +5,27 @@ from src.core.orchestrator import (
 )
 
 
-def test_should_execute_pipeline():
-
-    file_service = Mock()
-    backup_service = Mock()
-    excel_service = Mock()
-    report_service = Mock()
-
-    schema_validator = Mock()
-    business_validator = Mock()
-
-    text_normalizer = Mock()
-    city_normalizer = Mock()
+def test_should_receive_dependencies(app_config):
+    # O Orchestrator ainda não tem o método run(); por enquanto só monta as dependências.
+    dependencias = {
+        nome: Mock()
+        for nome in (
+            "file_service",
+            "backup_service",
+            "excel_service",
+            "report_service",
+            "schema_validator",
+            "business_validator",
+            "text_normalizer",
+            "city_normalizer",
+        )
+    }
 
     orchestrator = Orchestrator(
-        file_service=file_service,
-        backup_service=backup_service,
-        excel_service=excel_service,
-        report_service=report_service,
-        schema_validator=schema_validator,
-        business_validator=business_validator,
-        text_normalizer=text_normalizer,
-        city_normalizer=city_normalizer
+        app_config=app_config,
+        **dependencias
     )
 
-    orchestrator.run()
-
-    file_service.list_files.assert_called()
+    assert orchestrator.app_config is app_config
+    for nome, dependencia in dependencias.items():
+        assert getattr(orchestrator, nome) is dependencia

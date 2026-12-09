@@ -1,5 +1,7 @@
 # CorporateFlow Automation
 
+[![CI](https://github.com/PabloHoDev/corporateflow-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/PabloHoDev/corporateflow-automation/actions/workflows/ci.yml)
+
 Framework modular em Python para automação de processos corporativos baseados em planilhas e arquivos, com foco em rastreabilidade, padronização de dados, auditoria e redução de tarefas manuais.
 
 

@@ -1,32 +1,19 @@
-class Paths:
-    @staticmethod
-    def build_input_path(filename: str) -> Path:
-        ...
-#exemplo de teste
+from src.utils import paths
 
 
-from pathlib import Path
+def test_directories_live_inside_the_project():
 
-from src.utils.paths import Paths
-
-
-def test_should_build_input_path():
-
-    result = Paths.build_input_path(
-        "arquivo.xlsx"
-    )
-
-    assert result == Path(
-        "input/arquivo.xlsx"
-    )
+    for diretorio in (
+        paths.CONFIG_DIR,
+        paths.INPUT_DIR,
+        paths.OUTPUT_DIR,
+        paths.BACKUP_DIR,
+        paths.LOG_DIR,
+        paths.DOCS_DIR,
+    ):
+        assert diretorio.parent == paths.PROJECT_ROOT
 
 
-def test_should_build_output_path():
+def test_project_root_contains_the_source_code():
 
-    result = Paths.build_output_path(
-        "resultado.xlsx"
-    )
-
-    assert result == Path(
-        "output/resultado.xlsx"
-    )
+    assert (paths.PROJECT_ROOT / "src" / "utils" / "paths.py").is_file()
